@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My To-Do List</h1>
+        <button id="theme-toggle" class="btn-theme">🌙</button>
+    </header>
+
+    <form id="todo-form">
+        <div class="form-control">
+            <label for="todo-input">Tugas:</label>
+            <input type="text" id="todo-input" placeholder="Tambahkan tugas baru..." required>
+        </div>
+        <div class="form-control">
+            <label for="date-input">Tanggal:</label>
+            <input type="date" id="date-input" required>
+        </div>
+        <button type="submit" class="btn-add">Tambah Tugas</button>
+    </form>
+
+    <div class="filter-controls">
+        <label for="filter-select">Filter:</label>
+        <select id="filter-select">
+            <option value="all">Semua</option>
+            <option value="completed">Selesai</option>
+            <option value="pending">Belum Selesai</option>
+        </select>
+    </div>
+
+    <div class="delete-all-container">
+        <button id="delete-all-btn" class="btn-danger">Hapus Semua</button>
+    </div>
+
+    <div class="todo-container">
+        
+        <div class="todo-header">
+            <span class="header-task">Task</span>
+            <span class="header-date">Due Date</span>
+            <span class="header-status">Status</span>
+            <span class="header-action">Action</span>
+        </div>
+
+        <ul id="todo-list">
+        </ul>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
